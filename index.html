@@ -581,8 +581,8 @@
       }
       let currentCat = resolveInitialCategory();
 
-      // Optional plug-and-play Beehiiv/Brevo/Formspree endpoint (leave blank for instant unlock + mailto opt-in)
-      const NEWSLETTER_ENDPOINT = "";
+      // Live Formspree email capture endpoint (pulsenetworkhub.com)
+      const NEWSLETTER_ENDPOINT = "https://formspree.io/f/xbgyeyjn";
       const leadForm = document.getElementById("lead-form");
       const leadEmail = document.getElementById("lead-email");
       const leadStatus = document.getElementById("lead-status");
@@ -592,16 +592,28 @@
           ev.preventDefault();
           const em = (leadEmail && leadEmail.value || "").trim();
           if (em && NEWSLETTER_ENDPOINT) {
+            if (leadStatus) leadStatus.textContent = "Saving subscription and unlocking your guide...";
             fetch(NEWSLETTER_ENDPOINT, {
               method: "POST",
               headers: { "Content-Type": "application/json", "Accept": "application/json" },
-              body: JSON.stringify({ email: em, source: "pulsenetworkhub.com", topic: currentCat })
-            }).catch(() => {});
-          }
-          if (leadStatus) {
-            leadStatus.textContent = em
-              ? "Unlocked! Checklist opened below. (Opt-in noted for " + em + ")"
-              : "Unlocked! Your 2027 AI & Cyber Stack Checklist is ready below.";
+              body: JSON.stringify({
+                email: em,
+                source: "pulsenetworkhub.com",
+                topic: currentCat,
+                _subject: "New Pulse Network Hub Subscriber"
+              })
+            }).then((resp) => {
+              if (leadStatus) {
+                leadStatus.textContent = resp.ok
+                  ? "Subscribed! Your 2027 AI & Cyber Stack Checklist is unlocked below."
+                  : "Checklist unlocked below! (You can also email contact@pulsenetworkhub.com anytime.)";
+              }
+              if (resp.ok && leadEmail) leadEmail.value = "";
+            }).catch(() => {
+              if (leadStatus) leadStatus.textContent = "Checklist unlocked below!";
+            });
+          } else if (leadStatus) {
+            leadStatus.textContent = "Unlocked! Your 2027 AI & Cyber Stack Checklist is ready below.";
           }
           guideModal.classList.add("open");
         });
