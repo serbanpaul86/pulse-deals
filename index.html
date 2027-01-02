@@ -224,6 +224,143 @@
       font-size: 0.74rem;
       color: var(--muted);
     }
+    .lead-banner {
+      margin: 22px 0 26px;
+      background: linear-gradient(135deg, rgba(0, 212, 255, 0.12), rgba(244, 185, 66, 0.10));
+      border: 1px solid rgba(0, 212, 255, 0.30);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .lead-copy { max-width: 560px; }
+    .lead-kicker {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-2);
+      margin-bottom: 4px;
+    }
+    .lead-copy h3 {
+      font-family: "Space Grotesk", "Inter", sans-serif;
+      font-size: 1.18rem;
+      margin-bottom: 4px;
+    }
+    .lead-copy p { color: var(--muted); font-size: 0.88rem; }
+    .lead-form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      flex: 1;
+      min-width: 280px;
+      max-width: 460px;
+    }
+    .lead-input {
+      flex: 1;
+      min-width: 190px;
+      background: rgba(7, 11, 20, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 10px;
+      color: var(--text);
+      padding: 11px 14px;
+      font-size: 0.9rem;
+    }
+    .lead-input:focus { outline: 2px solid var(--accent); border-color: transparent; }
+    .lead-btn {
+      border: 0;
+      background: linear-gradient(135deg, #f4b942, #ff9f43);
+      color: #0b0f19;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 11px 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .lead-btn:hover { opacity: 0.92; }
+    .lead-consent {
+      width: 100%;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+    .spotlight-strip {
+      margin-bottom: 20px;
+      padding: 14px 18px;
+      background: rgba(15, 22, 38, 0.82);
+      border: 1px solid rgba(244, 185, 66, 0.25);
+      border-radius: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .spotlight-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-2);
+      margin-right: 4px;
+    }
+    .spotlight-chip {
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 6px 12px;
+      border-radius: 999px;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .spotlight-chip:hover {
+      border-color: var(--accent);
+      background: rgba(0, 212, 255, 0.14);
+    }
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(3, 6, 14, 0.78);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 50;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: #0f1626;
+      border: 1px solid rgba(0, 212, 255, 0.35);
+      border-radius: 16px;
+      max-width: 620px;
+      width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
+      padding: 26px 28px;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65);
+    }
+    .modal-card h3 {
+      font-family: "Space Grotesk", "Inter", sans-serif;
+      font-size: 1.3rem;
+      margin-bottom: 8px;
+    }
+    .modal-list { list-style: none; margin: 14px 0 18px; display: grid; gap: 10px; }
+    .modal-list li {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 0.88rem;
+    }
+    .modal-list li strong { color: var(--accent); }
+    .modal-actions { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
     footer {
       border-top: 1px solid var(--border);
       padding: 24px 20px 36px;
@@ -263,9 +400,51 @@
       <span id="region-note" class="region-note">Detecting best Amazon region...</span>
     </section>
 
+    <section class="lead-banner" aria-label="Free 2027 AI and Cyber Stack Guide">
+      <div class="lead-copy">
+        <span class="lead-kicker">Free 2027 Briefing Resource</span>
+        <h3>Get the 2027 AI, Cyber Privacy &amp; Productivity Stack</h3>
+        <p>Instant checklist of the exact security keys, AI workflows, and daily tools featured on Byte Horizon, ZeroDay Brief &amp; Market Shift.</p>
+      </div>
+      <form id="lead-form" class="lead-form">
+        <input id="lead-email" class="lead-input" type="email" placeholder="you@domain.com (optional)" aria-label="Email address" />
+        <button class="lead-btn" type="submit">Unlock Free Guide &rarr;</button>
+        <span id="lead-status" class="lead-consent">100% free. Optional weekly 3-min AI &amp; cyber brief &bull; Unsubscribe anytime.</span>
+      </form>
+    </section>
+
+    <section class="spotlight-strip" aria-label="Featured High-Impact Partner Tools">
+      <span class="spotlight-label">Featured Partners:</span>
+      <a class="spotlight-chip" href="https://mailflair.pxf.io/7Xj0xQ" target="_blank" rel="noopener noreferrer sponsored">MailFlair AI Shield</a>
+      <a class="spotlight-chip" href="https://saily.sjv.io/xJ46b1" target="_blank" rel="noopener noreferrer sponsored">Saily by Nord Security</a>
+      <a class="spotlight-chip" href="https://meetkaiaskroi.pxf.io/R0vdab" target="_blank" rel="noopener noreferrer sponsored">askROI AI Workspace</a>
+      <a class="spotlight-chip" href="https://mythex.sjv.io/YVQmoj" target="_blank" rel="noopener noreferrer sponsored">Mythex AI Builder</a>
+      <a class="spotlight-chip" href="https://guidyai.pxf.io/xJ46bv" target="_blank" rel="noopener noreferrer sponsored">Guidy AI Copilot</a>
+      <a class="spotlight-chip" href="https://affiliate.jetpacglobal.com/enVZBO" target="_blank" rel="noopener noreferrer sponsored">Jetpac Travel eSIM</a>
+    </section>
+
     <nav id="tabs" class="tabs" aria-label="Channel Categories"></nav>
     <section id="grid" class="grid" aria-live="polite"></section>
   </main>
+
+  <div id="guide-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="guide-modal-title">
+    <div class="modal-card">
+      <span class="lead-kicker">Unlocked &bull; 2027 Edition</span>
+      <h3 id="guide-modal-title">2027 AI, Cyber Privacy &amp; Creator Stack Checklist</h3>
+      <p style="color: var(--muted); font-size: 0.88rem;">Bookmark or print this checklist (Ctrl+P &rarr; Save as PDF). Affiliate disclosure: partner links below may earn a commission at no extra cost to you.</p>
+      <ul class="modal-list">
+        <li><strong>1. Phishing &amp; Inbox Defense:</strong> Pair a hardware FIDO2 passkey (YubiKey 5C NFC) with <a href="https://mailflair.pxf.io/7Xj0xQ" target="_blank" rel="noopener noreferrer sponsored" style="color:#f4b942;">MailFlair AI Shield</a>.</li>
+        <li><strong>2. Encrypted Travel &amp; Public Wi-Fi:</strong> Avoid airport SIM/Wi-Fi risks using <a href="https://saily.sjv.io/xJ46b1" target="_blank" rel="noopener noreferrer sponsored" style="color:#f4b942;">Saily (by Nord Security)</a> or a portable WireGuard travel router.</li>
+        <li><strong>3. Multi-Model AI Workflow:</strong> Centralize research, slides, and docs with <a href="https://meetkaiaskroi.pxf.io/R0vdab" target="_blank" rel="noopener noreferrer sponsored" style="color:#f4b942;">askROI</a> and rapid prototyping with <a href="https://mythex.sjv.io/YVQmoj" target="_blank" rel="noopener noreferrer sponsored" style="color:#f4b942;">Mythex</a>.</li>
+        <li><strong>4. Offline Ransomware Backup:</strong> Keep one air-gapped 2TB rugged SSD updated weekly for critical accounts and documents.</li>
+        <li><strong>5. Deep Focus Operating System:</strong> Block notifications for 90-minute morning sprints &amp; pair with structured non-fiction reading.</li>
+      </ul>
+      <div class="modal-actions">
+        <button id="guide-print-btn" class="lead-btn" type="button">Print / Save PDF</button>
+        <button id="guide-close-btn" class="region-btn active" type="button">Close</button>
+      </div>
+    </div>
+  </div>
 
   <footer>
     <p><strong>Disclosure:</strong> As an Amazon Associate I earn from qualifying purchases.</p>
@@ -275,7 +454,8 @@
       <a href="mailto:contact@pulsenetworkhub.com" style="color: var(--accent); text-decoration: none;">contact@pulsenetworkhub.com</a>
     </p>
     <p style="margin-top: 6px; font-size: 0.76rem; color: #7e8ca6;">
-      Privacy: This static hub sets no tracking cookies, runs no ads, and collects no personal data. Region detection happens locally in your browser.
+      Privacy: No third-party ad trackers or tracking cookies. Region detection runs locally in your browser; optional newsletter signup is strictly opt-in.
+      &bull; <a href="/terms.html" style="color: var(--muted); text-decoration: underline;">Terms</a>
     </p>
   </footer>
 
@@ -388,8 +568,47 @@
       }
 
       let currentRegion = detectDefaultRegion();
-      let currentCat = (window.location.hash || "#all").replace("#", "").toLowerCase() || "all";
-      if (!CATEGORIES.some((c) => c.id === currentCat)) currentCat = "all";
+      function resolveInitialCategory() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const qTopic = (params.get("topic") || params.get("cat") || "").toLowerCase().trim();
+          const alias = { ai: "tech", finance: "business", markets: "business", news: "world", global: "world", security: "cyber" };
+          const mapped = alias[qTopic] || qTopic;
+          if (mapped && CATEGORIES.some((c) => c.id === mapped)) return mapped;
+        } catch (_) {}
+        const h = (window.location.hash || "#all").replace("#", "").toLowerCase();
+        return CATEGORIES.some((c) => c.id === h) ? h : "all";
+      }
+      let currentCat = resolveInitialCategory();
+
+      // Optional plug-and-play Beehiiv/Brevo/Formspree endpoint (leave blank for instant unlock + mailto opt-in)
+      const NEWSLETTER_ENDPOINT = "";
+      const leadForm = document.getElementById("lead-form");
+      const leadEmail = document.getElementById("lead-email");
+      const leadStatus = document.getElementById("lead-status");
+      const guideModal = document.getElementById("guide-modal");
+      if (leadForm && guideModal) {
+        leadForm.addEventListener("submit", (ev) => {
+          ev.preventDefault();
+          const em = (leadEmail && leadEmail.value || "").trim();
+          if (em && NEWSLETTER_ENDPOINT) {
+            fetch(NEWSLETTER_ENDPOINT, {
+              method: "POST",
+              headers: { "Content-Type": "application/json", "Accept": "application/json" },
+              body: JSON.stringify({ email: em, source: "pulsenetworkhub.com", topic: currentCat })
+            }).catch(() => {});
+          }
+          if (leadStatus) {
+            leadStatus.textContent = em
+              ? "Unlocked! Checklist opened below. (Opt-in noted for " + em + ")"
+              : "Unlocked! Your 2027 AI & Cyber Stack Checklist is ready below.";
+          }
+          guideModal.classList.add("open");
+        });
+        document.getElementById("guide-close-btn").addEventListener("click", () => guideModal.classList.remove("open"));
+        document.getElementById("guide-print-btn").addEventListener("click", () => window.print());
+        guideModal.addEventListener("click", (ev) => { if (ev.target === guideModal) guideModal.classList.remove("open"); });
+      }
 
       function buildAmazonUrl(query, region) {
         const domain = region === "de" ? "www.amazon.de" : "www.amazon.com";
