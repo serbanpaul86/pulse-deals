@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name='impact-site-verification' value='e2c4c756-9dd1-485c-a6ba-2c234ba262c7'>
+  <title>Pulse Network Hub — Curated Gear, AI Tools &amp; Tech Picks</title>
+  <meta name="description" content="Curated hardware, cybersecurity gear, EV accessories, AI software, gaming setups, and top non-fiction books featured across Pulse Network and Elite Aura HQ." />
+  <link rel="canonical" href="https://pulsenetworkhub.com/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23070b14'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%2300d4ff' stroke-width='5'/%3E%3Cpath d='M16 32h9l4-10 6 20 4-10h9' fill='none' stroke='%23f4b942' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Pulse Network Hub" />
+  <meta property="og:url" content="https://pulsenetworkhub.com/" />
+  <meta property="og:title" content="Pulse Network Hub — Curated Gear, AI Tools &amp; Tech Picks" />
+  <meta property="og:description" content="Hand-picked cybersecurity gear, AI software, EV accessories, gaming hardware, and top non-fiction books with automatic US &amp; EU store routing." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Pulse Network Hub — Curated Gear, AI Tools &amp; Tech Picks" />
+  <meta name="twitter:description" content="Hand-picked tech, cyber, EV, gaming &amp; productivity recommendations across our media network." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0f1626;
+      --surface-hover: #151f35;
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #f3f7ff;
+      --muted: #9aa7c0;
+      --accent: #00d4ff;
+      --accent-2: #f4b942;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(1200px 600px at 15% -10%, rgba(0, 212, 255, 0.14), transparent 60%),
+                  radial-gradient(900px 500px at 85% 0%, rgba(244, 185, 66, 0.10), transparent 55%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+    .disclosure-bar {
+      background: rgba(244, 185, 66, 0.10);
+      border-bottom: 1px solid rgba(244, 185, 66, 0.25);
+      color: #f9e4b7;
+      font-size: 0.82rem;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(14px);
+      background: rgba(7, 11, 20, 0.86);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 14px var(--accent);
+    }
+    .brand h1 {
+      font-family: "Space Grotesk", "Inter", sans-serif;
+      font-size: 1.12rem;
+      letter-spacing: -0.01em;
+    }
+    .region-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+    .region-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+    .region-btn.active {
+      background: var(--accent);
+      color: #04111d;
+    }
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    .hero {
+      margin-bottom: 24px;
+    }
+    .hero h2 {
+      font-family: "Space Grotesk", "Inter", sans-serif;
+      font-size: clamp(1.5rem, 3.2vw, 2.2rem);
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    .hero p {
+      color: var(--muted);
+      max-width: 680px;
+      font-size: 0.96rem;
+    }
+    .region-note {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 0.82rem;
+      color: var(--accent);
+      background: rgba(0, 212, 255, 0.08);
+      border: 1px solid rgba(0, 212, 255, 0.22);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 22px 0 24px;
+    }
+    .tab-pill {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.84rem;
+      font-weight: 500;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .tab-pill:hover {
+      color: var(--text);
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+    .tab-pill.active {
+      background: rgba(0, 212, 255, 0.15);
+      border-color: var(--accent);
+      color: var(--text);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      background: var(--surface-hover);
+      border-color: rgba(0, 212, 255, 0.35);
+    }
+    .card-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-2);
+      margin-bottom: 6px;
+    }
+    .card h3 {
+      font-family: "Space Grotesk", "Inter", sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.32;
+      margin-bottom: 6px;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 0.87rem;
+    }
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      text-decoration: none;
+      background: linear-gradient(135deg, #00d4ff, #27a8ff);
+      color: #04111d;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 11px 14px;
+      border-radius: 10px;
+      transition: opacity 0.15s ease;
+    }
+    .cta-btn:hover { opacity: 0.92; }
+    .cta-sub {
+      display: block;
+      text-align: center;
+      margin-top: 6px;
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 20px 36px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    footer strong { color: var(--text); }
+  </style>
+</head>
+<body>
+  <div class="disclosure-bar">
+    <strong>Disclosure:</strong> As an Amazon Associate I earn from qualifying purchases.
+  </div>
+
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <h1>Pulse Network &amp; Elite Aura — Gear &amp; Reading Hub</h1>
+      </div>
+      <div class="region-switch" role="group" aria-label="Select Amazon Store Region">
+        <button id="btn-us" class="region-btn" type="button">US / Global (Amazon.com)</button>
+        <button id="btn-de" class="region-btn" type="button">Europe / DE (Amazon.de)</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2 id="hero-title">Curated Hardware, Security Gear &amp; Top Books</h2>
+      <p id="hero-desc">
+        Every pick featured across our daily briefings and explainer videos — automatically routed to your closest Amazon store.
+      </p>
+      <span id="region-note" class="region-note">Detecting best Amazon region...</span>
+    </section>
+
+    <nav id="tabs" class="tabs" aria-label="Channel Categories"></nav>
+    <section id="grid" class="grid" aria-live="polite"></section>
+  </main>
+
+  <footer>
+    <p><strong>Disclosure:</strong> As an Amazon Associate I earn from qualifying purchases.</p>
+    <p style="margin-top: 6px;">Some partner links are affiliate links, meaning we may earn a commission at no extra cost to you. Product availability and live pricing are shown directly on each retailer's website.</p>
+    <p style="margin-top: 10px;">
+      <strong>Pulse Network Media</strong> &bull; Partnerships &amp; Contact:
+      <a href="mailto:contact@pulsenetworkhub.com" style="color: var(--accent); text-decoration: none;">contact@pulsenetworkhub.com</a>
+    </p>
+    <p style="margin-top: 6px; font-size: 0.76rem; color: #7e8ca6;">
+      Privacy: This static hub sets no tracking cookies, runs no ads, and collects no personal data. Region detection happens locally in your browser.
+    </p>
+  </footer>
+
+  <script>
+    (function () {
+      const TAGS = {
+        us: "pulsenetwor0a-20",
+        de: "pulsenetwor05-21"
+      };
+
+      const CATEGORIES = [
+        { id: "all", label: "All Channels" },
+        { id: "aura", label: "Elite Aura HQ" },
+        { id: "cyber", label: "ZeroDay Brief" },
+        { id: "tech", label: "Byte Horizon" },
+        { id: "auto", label: "Torque Report" },
+        { id: "gaming", label: "Patch Note Daily" },
+        { id: "business", label: "Market Shift" },
+        { id: "space", label: "Orbit Signal" },
+        { id: "film", label: "Box Office Brief" },
+        { id: "creator", label: "Fame Ledger" },
+        { id: "history", label: "Chronicle Drop" },
+        { id: "world", label: "Pulse Ten" }
+      ];
+
+      const ITEMS = [
+        // Featured AI, Security & Creator Partner Tools (Impact.com)
+        { cat: "cyber", channel: "ZeroDay Brief • Tool Partner", title: "MailFlair — AI Email Phishing Shield", desc: "Real-time Gmail add-on that detects phishing, scams, and malicious attachments in plain English.", directUrl: "https://mailflair.pxf.io/7Xj0xQ", ctaLabel: "Try MailFlair" },
+        { cat: "cyber", channel: "ZeroDay Brief • By Nord Security", title: "Saily — Secure Travel eSIM & Web Protection", desc: "Global travel data plans built by Nord Security with ad-blocking and malicious-site protection.", directUrl: "https://saily.sjv.io/xJ46b1", ctaLabel: "Get Saily eSIM" },
+        { cat: "cyber", channel: "ZeroDay Brief • Security Hardware", title: "ARCCTV — Solar Smart Security Cameras", desc: "Wireless outdoor and home surveillance cameras with remote mobile monitoring.", directUrl: "https://arcctvlife.sjv.io/9V5dQ5", ctaLabel: "View ARCCTV" },
+        { cat: "world", channel: "Pulse Ten • Travel Partner", title: "Jetpac Global — eSIM + Airport Lounge Perk", desc: "Data coverage across 200+ destinations with SmartDelay free lounge access on flight delays.", directUrl: "https://affiliate.jetpacglobal.com/enVZBO", ctaLabel: "Explore Jetpac" },
+        { cat: "world", channel: "Pulse Ten • By Nord Security", title: "Saily — Secure Global Travel eSIM", desc: "Avoid roaming fees and public Wi-Fi risks when traveling across 190+ countries.", directUrl: "https://saily.sjv.io/xJ46b1", ctaLabel: "Get Saily eSIM" },
+        { cat: "history", channel: "Chronicle Drop • Travel Partner", title: "Nomad eSIM — Global Data Plans", desc: "Fast regional and global eSIM data packages for travelers and history explorers.", directUrl: "https://lotusflareinc.pxf.io/Pz3dke", ctaLabel: "Check Nomad eSIM" },
+        { cat: "tech", channel: "Byte Horizon • Dev Partner", title: "PyProxy — Residential & ISP Proxy Network", desc: "Proxy infrastructure built for QA testing, SEO monitoring, and automated dev workflows.", directUrl: "https://pyproxy.sjv.io/enVZBz", ctaLabel: "Explore PyProxy" },
+        { cat: "tech", channel: "Byte Horizon • Tool Partner", title: "askROI by MeetKai — All-in-One AI Workspace", desc: "Multi-model AI platform for deep research, documents, slides, images, and videos.", directUrl: "https://meetkaiaskroi.pxf.io/R0vdab", ctaLabel: "Explore askROI" },
+        { cat: "tech", channel: "Byte Horizon • Tool Partner", title: "Mythex — AI No-Code App & Web Builder", desc: "Build and publish web or mobile apps simply by describing them in plain English.", directUrl: "https://mythex.sjv.io/YVQmoj", ctaLabel: "Launch with Mythex" },
+        { cat: "tech", channel: "Byte Horizon • Tool Partner", title: "Guidy AI — Real-Time Screen Assistant", desc: "Windows & browser AI copilot that guides you click-by-click through complex software.", directUrl: "https://guidyai.pxf.io/xJ46bv", ctaLabel: "Check Guidy AI" },
+        { cat: "space", channel: "Orbit Signal • Tech Partner", title: "MemoMind — Camera-Free AI Smart Glasses", desc: "Lightweight dual MicroLED display glasses with live translation and hands-free recaps.", directUrl: "https://memomind.sjv.io/m4Wyb1", ctaLabel: "See MemoMind" },
+        { cat: "creator", channel: "Fame Ledger • Creator Partner", title: "W.A. Production — Audio Plugins & Sound Tools", desc: "Studio VST plugins, MIDI generators, and sound packs for creators and producers.", directUrl: "https://waproduction.sjv.io/NGOyP2", ctaLabel: "Browse W.A. Production" },
+        { cat: "creator", channel: "Fame Ledger • Gadget Partner", title: "PicPak — Smart E-Ink Photo Display", desc: "Ultra-thin low-power e-ink album for minimalist desks and curated art displays.", directUrl: "https://picpak.pxf.io/dy1JZk", ctaLabel: "View PicPak" },
+        { cat: "aura", channel: "Elite Aura HQ • AI Partner", title: "askROI by MeetKai — All-in-One AI Workspace", desc: "Research, synthesize, and produce structured work faster with multi-model AI.", directUrl: "https://meetkaiaskroi.pxf.io/R0vdab", ctaLabel: "Explore askROI" },
+
+        // Elite Aura HQ
+        { cat: "aura", channel: "Elite Aura HQ", title: "Atomic Habits & Dopamine Nation", desc: "Science-backed books on habit loops, focus, and reclaiming attention.", query: "Atomic Habits James Clear Dopamine Nation Book" },
+        { cat: "aura", channel: "Elite Aura HQ", title: "Why We Sleep — Matthew Walker", desc: "Deep-sleep neuroscience and practical circadian recovery strategies.", query: "Why We Sleep Matthew Walker Book" },
+        { cat: "aura", channel: "Elite Aura HQ", title: "Micronized Creatine Monohydrate", desc: "Most researched supplement for muscle strength and cognitive energy.", query: "Optimum Nutrition Micronized Creatine Monohydrate" },
+        { cat: "aura", channel: "Elite Aura HQ", title: "The Almanack of Naval Ravikant", desc: "Leverage, compounding systems, and modern wealth principles.", query: "The Almanack of Naval Ravikant Book" },
+
+        // ZeroDay Brief
+        { cat: "cyber", channel: "ZeroDay Brief", title: "YubiKey 5C NFC FIDO2 Security Key", desc: "Phishing-resistant hardware authentication for critical accounts.", query: "YubiKey 5C NFC FIDO2 Hardware Security Key" },
+        { cat: "cyber", channel: "ZeroDay Brief", title: "GL.iNet Portable Encrypted VPN Router", desc: "Secure Wi-Fi 6 travel router with built-in WireGuard & OpenVPN.", query: "GL.iNet Portable Travel VPN Router WiFi 6" },
+        { cat: "cyber", channel: "ZeroDay Brief", title: "Samsung T7 Shield Portable SSD (2TB)", desc: "Rugged offline backup drive to defend against ransomware.", query: "Samsung T7 Shield Portable SSD 2TB" },
+        { cat: "cyber", channel: "ZeroDay Brief", title: "Faraday Signal Blocking Phone Pouch", desc: "RFID and wireless shielding pouch for travel privacy.", query: "Faraday Bag Signal Blocking Phone Pouch RFID" },
+
+        // Byte Horizon
+        { cat: "tech", channel: "Byte Horizon", title: "Samsung 990 PRO 2TB NVMe SSD", desc: "High-speed PCIe Gen4 storage for local AI models and dev workloads.", query: "Samsung 990 PRO 2TB NVMe SSD" },
+        { cat: "tech", channel: "Byte Horizon", title: "Ryzen AI Mini PC Workstation (32GB+ RAM)", desc: "Compact low-power compute box for local LLMs and automation.", query: "Ryzen Mini PC 32GB RAM Workstation" },
+        { cat: "tech", channel: "Byte Horizon", title: "Keychron Wireless Mechanical Keyboard", desc: "Tactile hot-swappable keyboard built for long engineering sessions.", query: "Keychron Wireless Mechanical Keyboard" },
+        { cat: "tech", channel: "Byte Horizon", title: "Anker Prime 27,650mAh 250W Power Bank", desc: "Airline-safe high-wattage laptop and mobile fast charger.", query: "Anker Prime 27650mAh 250W Power Bank" },
+
+        // Torque Report
+        { cat: "auto", channel: "Torque Report", title: "Level 2 Portable EV Charger", desc: "Fast home and road-trip charging for electric and plug-in hybrid vehicles.", query: "Level 2 Portable EV Charger" },
+        { cat: "auto", channel: "Torque Report", title: "4K Dual Dash Cam (Sony STARVIS 2)", desc: "Night-vision front and rear recording for highway and parking protection.", query: "4K Dual Dash Cam Sony STARVIS 2" },
+        { cat: "auto", channel: "Torque Report", title: "Bluetooth OBD2 Car Diagnostic Scanner", desc: "Read fault codes, battery health, and live telemetry from your phone.", query: "Bluetooth OBD2 Scanner Car Diagnostic Tool" },
+        { cat: "auto", channel: "Torque Report", title: "NOCO Boost Lithium Car Jump Starter", desc: "Compact emergency 12V jump pack for winter cold starts.", query: "NOCO Boost Portable Car Jump Starter" },
+
+        // Patch Note Daily
+        { cat: "gaming", channel: "Patch Note Daily", title: "Hall-Effect Wireless Gaming Controller", desc: "Zero-drift magnetic thumbsticks for competitive PC and console play.", query: "Hall Effect Wireless Gaming Controller PC" },
+        { cat: "gaming", channel: "Patch Note Daily", title: "27-Inch 240Hz QHD Fast IPS Monitor", desc: "Ultra-smooth competitive frame clarity for FPS and esports titles.", query: "27 Inch 240Hz QHD Gaming Monitor IPS" },
+        { cat: "gaming", channel: "Patch Note Daily", title: "Logitech G PRO X Superlight Mouse", desc: "Featherweight pro-grade wireless precision gaming mouse.", query: "Logitech G PRO X Superlight Wireless Gaming Mouse" },
+        { cat: "gaming", channel: "Patch Note Daily", title: "SteelSeries Arctis Nova Pro Wireless", desc: "Low-latency spatial audio headset with hot-swap dual batteries.", query: "SteelSeries Arctis Nova Pro Wireless Gaming Headset" },
+
+        // Market Shift
+        { cat: "business", channel: "Market Shift", title: "7 Powers — Hamilton Helmer", desc: "The definitive framework on durable corporate moats and strategy.", query: "7 Powers Hamilton Helmer Business Strategy Book" },
+        { cat: "business", channel: "Market Shift", title: "The Psychology of Money — Morgan Housel", desc: "Timeless lessons on capital, risk, and business decision-making.", query: "The Psychology of Money Morgan Housel Book" },
+        { cat: "business", channel: "Market Shift", title: "Good Strategy Bad Strategy", desc: "Why major turnarounds succeed and corporate giants stumble.", query: "Good Strategy Bad Strategy Richard Rumelt Book" },
+
+        // Orbit Signal
+        { cat: "space", channel: "Orbit Signal", title: "Celestron Astronomy Telescope", desc: "Clear planetary and lunar viewing for backyard space enthusiasts.", query: "Celestron Telescope Astronomy Adults" },
+        { cat: "space", channel: "Orbit Signal", title: "Celestron SkyMaster Astronomy Binoculars", desc: "Wide-field stargazing and satellite tracking optics.", query: "Celestron SkyMaster Astronomy Binoculars" },
+        { cat: "space", channel: "Orbit Signal", title: "Ignition! — Rocket Propellants History", desc: "Cult-classic engineering history of orbital rocket propulsion.", query: "Ignition Rocket Propellants John Clark Book" },
+
+        // Box Office Brief
+        { cat: "film", channel: "Box Office Brief", title: "Panasonic 4K Ultra HD Blu-ray Player", desc: "Reference Dolby Vision disc playback for home cinema collectors.", query: "Panasonic 4K Ultra HD Blu-ray Player Dolby Vision" },
+        { cat: "film", channel: "Box Office Brief", title: "Dolby Atmos Home Theater Soundbar", desc: "Cinematic surround sound upgrade for living-room premieres.", query: "Dolby Atmos Soundbar Home Theater System" },
+
+        // Fame Ledger
+        { cat: "creator", channel: "Fame Ledger", title: "Shure MV7+ Podcast & Studio Microphone", desc: "Broadcast-grade USB/XLR dynamic mic used by top creators.", query: "Shure MV7+ Podcast Microphone USB XLR" },
+        { cat: "creator", channel: "Fame Ledger", title: "DJI Osmo Pocket 3 Creator Combo", desc: "Pocket 4K gimbal camera with 1-inch sensor for pro creator footage.", query: "DJI Osmo Pocket 3 Creator Combo" },
+
+        // Chronicle Drop
+        { cat: "history", channel: "Chronicle Drop", title: "SPQR: A History of Ancient Rome", desc: "Mary Beard's acclaimed deep dive into the rise of the Roman world.", query: "SPQR Mary Beard Ancient Rome History Book" },
+        { cat: "history", channel: "Chronicle Drop", title: "The Silk Roads — Peter Frankopan", desc: "A sweeping new history of global trade, empires, and discovery.", query: "The Silk Roads Peter Frankopan World History Book" },
+
+        // Pulse Ten
+        { cat: "world", channel: "Pulse Ten", title: "Prisoners of Geography — Tim Marshall", desc: "Essential maps explaining global geopolitics and strategic flashpoints.", query: "Prisoners of Geography Tim Marshall Book" },
+        { cat: "world", channel: "Pulse Ten", title: "The World for Sale — Javier Blas", desc: "Inside the global commodities traders moving oil, metals, and food.", query: "The World for Sale Javier Blas Global Economics Book" }
+      ];
+
+      function detectDefaultRegion() {
+        try {
+          const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+          if (tz.startsWith("Europe/")) return "de";
+          const lang = (navigator.language || "").toLowerCase();
+          if (/^(de|ro|at|ch|fr|it|es|nl|pl|be|cz|hu|bg|gr|pt|se|dk|fi|sk|hr|si)\b/.test(lang)) {
+            return "de";
+          }
+        } catch (_) {}
+        return "us";
+      }
+
+      let currentRegion = detectDefaultRegion();
+      let currentCat = (window.location.hash || "#all").replace("#", "").toLowerCase() || "all";
+      if (!CATEGORIES.some((c) => c.id === currentCat)) currentCat = "all";
+
+      function buildAmazonUrl(query, region) {
+        const domain = region === "de" ? "www.amazon.de" : "www.amazon.com";
+        const tag = TAGS[region];
+        return "https://" + domain + "/s?k=" + encodeURIComponent(query) + "&tag=" + encodeURIComponent(tag);
+      }
+
+      function renderTabs() {
+        const tabsEl = document.getElementById("tabs");
+        tabsEl.innerHTML = "";
+        CATEGORIES.forEach((cat) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "tab-pill" + (cat.id === currentCat ? " active" : "");
+          btn.textContent = cat.label;
+          btn.addEventListener("click", () => {
+            currentCat = cat.id;
+            history.replaceState(null, "", "#" + cat.id);
+            renderTabs();
+            renderGrid();
+          });
+          tabsEl.appendChild(btn);
+        });
+      }
+
+      function renderRegionUI() {
+        document.getElementById("btn-us").classList.toggle("active", currentRegion === "us");
+        document.getElementById("btn-de").classList.toggle("active", currentRegion === "de");
+        const note = document.getElementById("region-note");
+        note.textContent = currentRegion === "de"
+          ? "Active Store: Amazon.de (Europe / EUR shipping)"
+          : "Active Store: Amazon.com (US / Global shipping)";
+      }
+
+      function renderGrid() {
+        const grid = document.getElementById("grid");
+        grid.innerHTML = "";
+        const filtered = currentCat === "all" ? ITEMS : ITEMS.filter((i) => i.cat === currentCat);
+        const storeLabel = currentRegion === "de" ? "Amazon.de" : "Amazon.com";
+
+        filtered.forEach((item) => {
+          const card = document.createElement("article");
+          card.className = "card";
+          const isDirect = Boolean(item.directUrl);
+          const url = isDirect ? item.directUrl : buildAmazonUrl(item.query, currentRegion);
+          const btnText = isDirect
+            ? (item.ctaLabel || "Visit Partner") + " &rarr;"
+            : "Check Live Price on " + storeLabel + " &rarr;";
+          const subText = isDirect
+            ? "Official partner link &bull; Paid affiliate link"
+            : "Direct " + storeLabel + " link &bull; Paid affiliate link";
+          card.innerHTML =
+            '<div>' +
+              '<span class="card-badge">' + item.channel + '</span>' +
+              '<h3>' + item.title + '</h3>' +
+              '<p>' + item.desc + '</p>' +
+            '</div>' +
+            '<div>' +
+              '<a class="cta-btn" href="' + url + '" target="_blank" rel="noopener noreferrer sponsored">' +
+                btnText +
+              '</a>' +
+              '<span class="cta-sub">' + subText + '</span>' +
+            '</div>';
+          grid.appendChild(card);
+        });
+      }
+
+      document.getElementById("btn-us").addEventListener("click", () => {
+        currentRegion = "us";
+        renderRegionUI();
+        renderGrid();
+      });
+      document.getElementById("btn-de").addEventListener("click", () => {
+        currentRegion = "de";
+        renderRegionUI();
+        renderGrid();
+      });
+      window.addEventListener("hashchange", () => {
+        const h = (window.location.hash || "#all").replace("#", "").toLowerCase();
+        if (CATEGORIES.some((c) => c.id === h)) {
+          currentCat = h;
+          renderTabs();
+          renderGrid();
+        }
+      });
+
+      renderRegionUI();
+      renderTabs();
+      renderGrid();
+    })();
+  </script>
+</body>
+</html>
